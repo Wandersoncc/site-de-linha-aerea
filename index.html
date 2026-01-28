@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viajar</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="assets/js/scripts.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plane h-8 w-8 transition-colors duration-300 text-background"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"></path></svg>
+            <p>Viajar</p>
+        </div>
+
+        <nav class="nav-bar">
+           
+           <a href="#destinos">Destinos</a>
+
+           <a href="#pacotes">Pacotes</a>
+
+           <a href="#depoimentos">Depoimentos</a>
+           
+           <a href="#contato">Contato</a>
+
+           <div>
+                <button class="btn-h" href="#orcamento">Orçamento Grátis</button>
+           </div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Descubra o Mundo<span id="sem"> Sem Limites</span></h1>
+
+                <p>
+                    Transformamos seus sonhos em destinos.
+                    Viagens personalizadas com experiências únicas para criar memórias que durarão para sempre.
+                </p>
+            </div>
+
+            <div class="hero-btn">
+               <a href="#orcamento" id="sol">Solicitar Orçamento</a>
+               <a href="#destinos" id="dest">Ver Destinos</a>
+            </div>
+
+            <div class="feat">
+                <div class="feat-item">
+                    <h2>250+</h2>
+                    <p>Destinos Incríveis</p>
+                </div>
+
+                <div class="feat-item">
+                    <h2>10K+</h2>
+                    <p>Clientes Satisfeitos</p>
+                </div>
+
+                <div class="feat-item">
+                    <h2>15+</h2>
+                    <p>Anos de Experiência</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="destinos" id="destinos">
+            <h3 class="title-h3">Destinos</h3>
+            <h1 class="title-h1">Destinos em Destaque</h1>
+            <p  class="title-p">Explore os lugares mais incríveis do mundo com pacotes exclusivos e experiências únicas</p>
+            <div class="destinos-content">
+                <div class="franca destinos-item">
+                    <span class="country"><img src="" alt="">França</span>
+                    <div class="text">
+                        <h3>Paris</h3>
+                        <p>A cidade do amor e da luz, famosa por sua arquitetura icônica e cultura vibrante.</p>
+                    </div>
+                </div>
+
+                <div class="tokyo destinos-item">
+                    <span class="country"><img src="" alt="">Japão</span>
+                    <div class="text">
+                        <h3>Tóquio</h3>
+                        <p>Uma metrópole futurista que combina tradição e modernidade de maneira única.</p>
+                    </div>
+                </div>
+
+                <div class="york destinos-item">
+                    <span class="country"><img src="" alt="">Estados Unidos</span>
+                    <div class="text">
+                        <h3>Nova York</h3>
+                        <p>A cidade que nunca dorme, repleta de cultura, entretenimento e diversidade.</p>
+                    </div>
+                </div>
+
+                <div class="roma destinos-item">
+                    <span class="country"><img src="" alt="">Itália</span>
+                    <div class="text">
+                        <h3>Roma</h3>
+                        <p>Um museu a céu aberto, onde a história antiga encontra a vida moderna.</p>
+                    </div>
+                </div>
+
+                <div class="santo destinos-item">
+                    <span class="country"><img src="" alt="">Grécia</span>
+                    <div class="text">
+                        <h3>Santorini</h3>
+                        <p>Uma ilha paradisíaca com paisagens deslumbrantes e um clima mágico.</p>
+                    </div>
+                </div>
+
+                <div class="maldivas destinos-item">
+                    <span class="country"><img src="" alt="">Ásia</span>
+                    <div class="text">
+                        <h3>Maldivas</h3>
+                        <p>Paraíso tropical com águas cristalinas e areias brancas.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="pacotes" id="pacotes">
+            <h3 class="title-h3">Pacotes</h3>
+            <h1 class="title-h1">Pacotes de Viagem</h1>
+            <p class="title-p">Pacotes completos com tudo incluso para você aproveitar ao máximo sua viagem</p>
+            <div class="pacotes-content">
+                <div class="pacote-item">
+                    <img src="imagens/thailand.avif" alt="">
+                    <div class="pacote-text">
+                        <span class="city">Bangkok e Phuket</span>
+                        <h3>Tailândia Exótica</h3>
+                        <p class="pricing">R$ 7.499 <span class="price">R$ 8.999</span></p>
+                        <span class="days">10 dias / 9 noites</span>
+                        <ul>
+                            <li id="plane">Passagem aérea</li>
+                            <li id="hotel">Hotéis boutique</li>
+                            <li id="tour">Passeios culturais</li>
+                            <li id="tour">Guia local</li>
+                        </ul>
+                        <button class="btn-p">Reservar Agora</button>
+                    </div>
+                </div>
+
+
+                <div class="pacote-item">
+                    <img src="imagens/classic.avif" alt="">
+                    <div class="pacote-text">
+                        <span class="city">Paris, Londres, Berlim</span>
+                        <h3>Europa Clássica</h3>
+                        <p class="pricing">R$ 10.499</p>
+                        <span class="days">15 dias / 14 noites</span>
+                        <ul>
+                            <li id="plane">Passagem aérea</li>
+                            <li id="hotel">Hotéis boutique</li>
+                            <li id="breakfast">Café da manhã</li>
+                            <li id="tour">Tour guiados</li>
+                        </ul>
+                        <button class="btn-p">Reservar Agora</button>
+                    </div>
+                </div>
+
+                <div class="pacote-item">
+                    <img src="imagens/cancun.avif" alt="" >
+                    <div class="pacote-text">
+                        <span class="city">Cancún, México</span>
+                        <h3>Caribe Tropical</h3>
+                        <p class="pricing">R$ 4.999 <span class="price">R$ 5.999</span></p>
+                        <span class="days">10 dias / 9 noites</span>
+                        <ul>
+                            <li id="plane">Passagem aérea</li>
+                            <li id="hotel">Hotéis 5 estrelas</li>
+                            <li id="breakfast">All Inclusive</li>
+                            <li id="tour">Passeios</li>
+                        </ul>
+                        <button class="btn-p">Reservar Agora</button>
+                    </div>
+                </div>
+            </div>
+
+            
+        </section>
+
+        <section class="depoimentos" id="depoimentos">
+            <h3 class="title-h3">Depoimentos</h3>
+            <h1 class="title-h1">O que nossos clientes dizem</h1>
+            <p class="title-p">Histórias reais de viajantes satisfeitos que exploraram o mundo conosco</p>
+            <div class="depoimentos-content">
+                <div class="depoimento-item">
+                    <img src="imagens/aspas-duplas.png" alt="" width="50px" class="dp-img">
+                    <p>"A viagem para as Maldivas foi simplesmente perfeita! Cada detalhe foi cuidadosamente planejado. O hotel era um sonho e os passeios foram inesquecíveis. Já estou planejando a próxima!"</p>
+
+                    <div class="element">
+                        <span>
+                            <img src="imagens/icon-women-isabella.avif" alt="" class="dp-user" width="80px">
+                        </span>
+                        <span class="name">
+                            <strong>Isabella Silva</strong>
+                            <span>Viajou para Maldivas</span>
+                        </span>
+                        <div class="stars">
+                            <img src="imagens/estrelas128.png" alt="" class="st-img">
+                        </div>
+                    </div>
+                </div>
+
+               <div class="depoimento-item">
+                    <img src="imagens/aspas-duplas.png" alt="" width="50px" class="dp-img">
+                    <p>"Minha viagem para a Tailândia foi simplesmente incrível! A organização foi impecável e cada detalhe foi pensado para tornar minha experiência inesquecível."</p>
+
+                    <div class="element">
+                        <span>
+                            <img src="imagens/icon-men-ricardo.avif" alt="" class="dp-user" width="80px">
+                        </span>
+                        <span class="name">
+                            <strong>Ricardo Oliveira</strong>
+                            <span>Viajou para Tailândia</span>
+                        </span>
+                        <div class="stars">
+                            <img src="imagens/estrelas128.png" alt="" class="st-img">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="depoimento-item">
+                    <img src="imagens/aspas-duplas.png" alt="" width="50px" class="dp-img">
+                    <p>"Fizemos o roteiro pela Europa com toda a família. O atendimento foi excepcional do início ao fim. Nos sentiram cuidados em cada etapa da viagem. Super recomendo!"</p>
+
+                    <div class="element">
+                        <span>
+                            <img src="imagens/icon-women-ana.avif" alt="" class="dp-user" width="80px">
+                        </span>
+                        <span class="name">
+                            <strong>Ana Santos</strong>
+                            <span>Viajou para Europa</span>
+                        </span>
+                        <div class="stars">
+                            <img src="imagens/estrelas128.png" alt="" class="st-img">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="depoimento-item">
+                    <img src="imagens/aspas-duplas.png" alt="" width="50px" class="dp-img">
+                    <p>"Sempre sonhei em conhecer o Japão e a experiência superou todas as expectativas. O guia local era fantástico e cada dia foi uma nova descoberta. Incrível!"</p>
+
+                    <div class="element">
+                        <span>
+                            <img src="imagens/icon-men-carlos.avif" alt="" class="dp-user" width="80px">
+                        </span>
+                        <span class="name">
+                            <strong>Carlos Mendes</strong>
+                            <span>Viajou para Japão</span>
+                        </span>
+                        <div class="stars">
+                            <img src="imagens/estrelas128.png" alt="" class="st-img">
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <section class="contato" id="contato">
+            <h3 class="title-h3">Contato</h3>
+            <h1 class="title-h1">Solicite Seu Orçamento</h1>
+            <p class="title-p">Preencha o formulário e receba uma proposta personalizada para sua viagem dos sonhos</p>
+            <div class="contato-content">
+                <div class="contato-items">
+                <span class="icon-circle">
+                        
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone h-5 w-5 text-primary"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </span>
+                    <span class="numero">
+                        <h3>Telefone</h3>
+                        <p>(11) 9999-9999</p>
+                        <p>Seg - Sex, 9h ás 18h</p>
+                    </span>
+                </div>
+
+                <div class="contato-items">
+                    <span class="icon-circle">
+                        
+                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail h-5 w-5 text-primary"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                    </span>
+                    <span class="numero">
+                        <h3>E-mail</h3>
+                        <p>contato@viajar.com</p>
+                        <p>Resposta em até 24h</p>
+                    </span>
+                </div>
+
+                <div class="contato-items">
+                    <span class="icon-circle">
+                        
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin h-5 w-5 text-primary"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    </span>
+                    <span class="numero">
+                        <h3>Endereço</h3>
+                        <p>Av. Paulista</p>
+                        <p>São Paulo - SP</p>
+                    </span>
+            </div>
+
+            <div class="form" id="orcamento">
+                <h2>Envie sua mensagem</h2>
+                <p>Conte-nos sobre a viagem que você deseja e entraremos em contato</p>
+                <form action="">
+                    <div class="grid-info">
+                        <div class="grid-ne">
+                            <label for="nome">Nome Completo</label>
+                            <input type="text" placeholder="Nome Completo" required>
+                        </div>
+
+                        <div class="grid-ne">
+                            <label for="email">E-mail</label>
+                            <input type="email" placeholder="E-mail" required>
+                        </div>
+                    </div>
+
+                    <div class="grid-info">
+                        <div class="grid-ne">
+    
+                            <label for="telefone">Telefone</label>
+                            <input type="tel" placeholder="Telefone" required>
+                        </div>
+
+                        <div class="grid-ne">
+                            <label for="destino">Selecione o destino</label>
+                            <select id="contato" name="contato">
+                                <option value="" disabled selected>Escolha um destino</option>
+                                <option value="paris">Paris</option>
+                                <option value="londres">Londres</option>
+                                <option value="roma">Roma</option>
+                                <option value="tokyo">Tóquio</option>
+                                <option value="tailandia">Tailândia</option>
+                                <option value="maldivas">Maldivas</option>
+                                <option value="cancun">Cancún</option>
+                                <option value="Santorini">Santorini</option>
+                                <option value="europa">Europa (múltiplos destinos)</option>
+    
+    
+    
+                            </select>
+    
+                        </div>
+                    </div>
+                    
+                    <label for="mensagem">Mensagem</label>
+                    <textarea name="" id="" cols="30" rows="5" placeholder="Conte-nos mais sobre a viagem que você deseja: datas, número de viajantes, preferências..." required></textarea>
+                    <button class="btn-c" type="submit"><span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send mr-2 h-4 w-4">
+                            <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg>
+                    </span>Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-container">
+                <div class="grid-footer">
+                    <div class="div-i">
+                        <div class="div-ii">
+                            <div class="logo-footer">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plane h-8 w-8 text-primary"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"></path></svg>
+                                <h3>Viajar</h3>
+                            </div>
+                            <p>
+                                Transformando sonhos em destinos desde 2009. Sua jornada começa aqui.
+                            </p>
+                
+                            <div class="social">
+                                <a href="#"><img src="" alt="" width="30px"></a>
+                                <a href="#"><img src="imagens/instagram.png" alt="" width="30px"></a>
+                                <a href="#"><img src="imagens/twitter.png" alt="" width="30px"></a>
+                                <a href="#"><img src="imagens/linkedin.png" alt="" width="30px"></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-item">
+                        <h3>Destinos Populares</h3>
+                        <ul>
+                            <li><a href="#">Paris</a></li>
+                            <li><a href="#">Tóquio</a></li>
+                            <li><a href="#">Nova York</a></li>
+                            <li><a href="#">Roma</a></li>
+                            <li><a href="#">Santorini</a></li>
+                            <li><a href="#">Maldivas</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-item">
+                        <h3>Links Rapidos</h3>
+                        <ul>
+                            <a href="#"><li>Destinos</li></a>
+                            <a href="#"><li>Pacotes</li></a>
+                            <a href="#"><li>Promoções</li></a>
+                            <a href="#"><li>Sobre Nós</li></a>
+                        </ul>
+                    </div>
+                    <div class="footer-item contato-footer">
+                        <h3>Contato</h3>
+                        <ul>
+                            <li>(11) 9999-9999</li>
+                            <li>contato@viajar.com</li>
+                            <li>Av. Paulista, São Paulo - SP</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <p>&copy; 2026 Viajar. Todos os direitos reservados.</p>
+                    <div>
+                        <p>Termos de Uso</p>
+                        <p>Política de Privacidade</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+</body>
+</html>
